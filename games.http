@@ -1,0 +1,16 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+GET http://localhost:5196
+###
+GET http://localhost:5196/games
+###
+GET http://localhost:5196/games/1
+###
+POST http://localhost:5196/games
+Content-Type: application/json
+
+{
+  "name" : "Minecraft",
+  "genre" : "Kids",
+  "price" : 199.99,
+  "releaseDate" : "2011-11-18"
+}
